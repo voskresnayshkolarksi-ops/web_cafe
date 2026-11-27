@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>Кофейня «Перемена»</title></head>
+<body>
+    <h1>Кофейня «Перемена»</h1>
+    <h2>Меню напитков</h2>
+    <ul>
+    {% for id, item in menu.items() %}
+        <li><a href="/drink/{{ id }}"><strong>{{ item.name }}</strong></a> — {{ item.volume }}, {{ item.price }} ₽</li>
+    {% endfor %}
+    </ul>
+</body>
+</html>
